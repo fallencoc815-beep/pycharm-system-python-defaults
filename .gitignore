@@ -1,0 +1,7 @@
+/dist/
+/.idea/
+*.iml
+*.class
+*.log
+*.jar
+*.zip

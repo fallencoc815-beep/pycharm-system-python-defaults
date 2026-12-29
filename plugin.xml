@@ -1,0 +1,18 @@
+<idea-plugin>
+  <id>local.singlefile.python313</id>
+  <name>System Python Defaults</name>
+  <vendor>fallencoc815-beep</vendor>
+  <version>3.1.0</version>
+  <idea-version since-build="251"/>
+  <description>Follow the Windows system Python for standalone scripts and the new Python project wizard. Existing projects retain their interpreters.</description>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.python</depends>
+  <applicationListeners>
+    <listener class="local.singlefile.PythonDefaults" topic="com.intellij.ide.AppLifecycleListener"/>
+    <listener class="local.singlefile.NewPythonProject" topic="com.intellij.openapi.actionSystem.ex.AnActionListener"/>
+  </applicationListeners>
+  <extensions defaultExtensionNs="com.intellij">
+    <directoryProjectConfigurator implementation="local.singlefile.SingleFilePython"
+       order="after PlatformProjectConfigurator, before sdk"/>
+  </extensions>
+</idea-plugin>
